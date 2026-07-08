@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: victorious-einstein-d2e7bb4c5b-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: victorious-einstein-d2e7bb4c5b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
